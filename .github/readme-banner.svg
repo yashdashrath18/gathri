@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="GATHRI banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B1206"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#FDE68A" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#FCA5A5" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#FDE68A" opacity="0.12"/>
+  <path d="M760 105 h58 l18 82 h-94Z" fill="#FDE68A"/><path d="M818 105 h58 l18 82 h-94Z" fill="#FCA5A5"/><path d="M876 105 h58 l18 82 h-94Z" fill="#FDE68A"/><path d="M934 105 h58 l18 82 h-94Z" fill="#FCA5A5"/><path d="M992 105 h58 l18 82 h-94Z" fill="#FDE68A"/><path d="M1050 105 h58 l18 82 h-94Z" fill="#FCA5A5"/><rect x="800" y="205" width="285" height="105" rx="18" fill="none" stroke="#FDE68A" stroke-width="8"/><circle cx="875" cy="258" r="28" fill="#FCA5A5"/><rect x="930" y="232" width="105" height="18" rx="9" fill="#FDE68A"/><rect x="930" y="268" width="78" height="18" rx="9" fill="#FCA5A5"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#FDE68A">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-1" fill="#FFFFFF">GATHRI</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">The campus marketplace.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#FCA5A5">Buy. Sell. Pass it on.</text>
+  <rect x="64" y="282" width="112" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="120.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Campus</text><rect x="190" y="282" width="177" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="278.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Marketplace</text><rect x="381" y="282" width="138" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="450.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Students</text>
+</svg>

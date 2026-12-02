@@ -1,4 +1,6 @@
-# Gathri — A campus-only marketplace
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Gathri banner" width="100%">
+</p>
 
 Gathri is a college-only marketplace prototype where students buy and sell what campus life actually cycles through: assignments and files, drawing sheets, drafting tools, lab gear, electronics, books, and hostel essentials.
 
